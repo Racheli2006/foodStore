@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OtakuTreasures - Anime Merchandise Store</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#1b9ebb',secondary:'#6A11CB'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+P+One&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"> 
+   <link rel="stylesheet" href="../CSS/styleIndex.css">
+</head>
+<body 
+class="bg-[#f8f9ff] min-h-screen">
+    <!-- Cherry Blossom Animation -->
+    <div id="cherry-blossoms" class="fixed w-full h-full pointer-events-none z-0"></div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-[#0f1a2e]/90 backdrop-blur-md border-b border-[#2a3a5a]">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center">
+                <a href="#" class="font-['Pacifico'] text-3xl text-primary text-glow">logo</a>
+                <nav class="hidden md:flex ml-10 space-x-6">
+                    <a href="#" class="text-white hover:text-primary transition font-['Orbitron'] text-sm uppercase tracking-wider">Home</a>
+                    <div class="relative group">
+                        <a href="#" class="text-white hover:text-primary transition font-['Orbitron'] text-sm uppercase tracking-wider flex items-center">
+                            Categories
+                            <div class="w-4 h-4 ml-1 flex items-center justify-center">
+                                <i class="ri-arrow-down-s-line"></i>
+                            </div>
+                        </a>
+                        <div class="absolute left-0 mt-2 w-48 bg-[#0f1a2e] border border-[#2a3a5a] rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <a href="#" class="block px-4 py-2 text-sm text-white hover:bg-primary/20 transition">Quiet</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-white hover:bg-primary/20 transition">Rhythmic</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-white hover:bg-primary/20 transition">Strings</a>
+                            <a href="#" class="block px-4 py-2 text-sm text-white hover:bg-primary/20 transition">Wedding</a>
+
+
+                        </div>
+                    </div>
+                    <a href="#" class="text-white hover:text-primary transition font-['Orbitron'] text-sm uppercase tracking-wider"> Appearance</a>
+                    <a href="#" class="text-white hover:text-primary transition font-['Orbitron'] text-sm uppercase tracking-wider">Blog</a>
+                    <a href="#" class="text-white hover:text-primary transition font-['Orbitron'] text-sm uppercase tracking-wider">Music News
+                    </a>
+                </nav>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <div class="relative">
+                    <input type="text" placeholder="Search anime or merch..." class="bg-[#1a2842] text-white rounded-full pl-10 pr-4 py-2 text-sm w-48 md:w-64 focus:outline-none focus:ring-2 focus:ring-primary border-none">
+                    <div class="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5 flex items-center justify-center text-gray-400">
+                        <i class="ri-search-line"></i>
+                    </div>
+                </div>
+                
+                <div class="w-10 h-10 flex items-center justify-center rounded-full bg-[#1a2842] text-white hover:text-primary transition cursor-pointer relative">
+                    <i class="ri-heart-line"></i>
+                </div>
+                
+                <div class="w-10 h-10 flex items-center justify-center rounded-full bg-[#1a2842] text-white hover:text-primary transition cursor-pointer relative">
+                    <i class="ri-shopping-cart-line"></i>
+                    <span class="absolute -top-1 -right-1 w-5 h-5 flex items-center justify-center bg-primary text-white text-xs rounded-full">3</span>
+                </div>
+                
+                <button  onclick="window.location.href='Register.html'"
+                class="hidden md:flex items-center bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-button transition whitespace-nowrap">
+                    <div class="w-5 h-5 mr-2 flex items-center justify-center">
+                        <i class="ri-user-line"></i>
+                    </div>
+                    Sign In
+                </button>
+                
+                <div class="w-10 h-10 md:hidden flex items-center justify-center rounded-full bg-[#1a2842] text-white hover:text-primary transition cursor-pointer">
+                    <i class="ri-menu-line"></i>
+                </div>
+            </div>
+        </div>
+      <div><h1></h1></div> 
+           
+       
+    </header>
+    <section></section>
+
+
+
+    <script src="../js/myScript.js"></script>
+</body>
+</html>
